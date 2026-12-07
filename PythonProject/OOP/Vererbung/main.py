@@ -21,8 +21,9 @@ class Fahrgast:
 
 
 class Ticket(ABC):
-    def __init__(self, preis):
-        self._preis = preis
+    def __init__(self, zone, verfallsdatum):
+        self._zone = zone
+        self._verfallsdatum = verfallsdatum
 
     @abstractmethod
     def ist_gueltig(self, datum, zone, name):
@@ -30,47 +31,56 @@ class Ticket(ABC):
 
 
 class Einzelticket(Ticket):
-    def __init__(self, preis, zone, verfallsdatum):
-        super().__init__(preis)
-        self._zone = zone
-        self._verfallsdatum = verfallsdatum
+    def __init__(self, zone, verfallsdatum):
+        super().__init__(zone, verfallsdatum)
 
     def ist_gueltig(self, datum, zone, name):
         return self._zone == zone and datum <= self._verfallsdatum
 
 
 class Mehrfachticket(Ticket):
-    def __init__(self, preis, zone, anzahl_Fahrten):
-        super().__init__(preis)
+    def __init__(self, zone, anzahl_Fahrten):
+        super().__init__(zone, None)
         self._anzahl_Fahrten = anzahl_Fahrten
-        self._zone = zone
 
-    def ist_gueltig(self, zone, datum, name):
+    def ist_gueltig(self, datum, zone, name):
         gueltig = self._zone == zone and self._anzahl_Fahrten > 0
         if gueltig:
             self._anzahl_Fahrten -= 1
-        return gueltig, self._anzahl_Fahrten
+        return gueltig
 
 
 class Generalticket(Ticket):
-    def __init__(self, preis, name, verfallsdatum):
-        super().__init__(preis)
+    def __init__(self, name, verfallsdatum):
+        super().__init__(None, verfallsdatum)
         self._name = name
-        self._verfallsdatum = verfallsdatum
 
-    def ist_gueltig(self, zone, datum, name):
+    def ist_gueltig(self, datum, zone, name):
         return self._name == name and datum <= self._verfallsdatum
 
 
 def zaehle_schwarzfahrer(fahrgaeste, zone, datum):
     schwarzfahrer = 0
     for f in fahrgaeste:
-        if not f.ist_gueltig(datum, zone, f.get_name()):
+        ticket = f.get_ticket()
+
+        if ticket is None or not ticket.ist_gueltig(datum, zone, f.get_name()):
             schwarzfahrer += 1
     return schwarzfahrer
 
+zone = "A"
 datum = datetime.date(2026, 10, 12)
 
-fahgaeste  = [(Fahrgast("Anna", Einzelticket("A", datetime.date(2026, 10, 12)))),
-              (Fahrgast("Ben", Einzelticket("A", datetime.date(2026, 10, 20)))),
-              (Fahrgast("Cem", Mehrfachticket("A", 3))]
+fahrgaeste = [
+    Fahrgast("Anna", Einzelticket("A", datetime.date(2026, 10, 12))),
+    Fahrgast("Ben", Einzelticket("B", datetime.date(2026, 10, 20))),
+    Fahrgast("Cem", Mehrfachticket("A", 3)),
+    Fahrgast("Dana", Mehrfachticket("A", 0)),
+    Fahrgast("Emil", Generalticket("Emil", datetime.date(2026, 12, 31))),
+    Fahrgast("Fiona", Generalticket("Emil", datetime.date(2026, 12, 31))),
+    Fahrgast("Gregor", Generalticket("Gregor", datetime.date(2026, 9, 30))),
+    Fahrgast("Hanna", None)
+]
+
+anzahl = zaehle_schwarzfahrer(fahrgaeste, zone, datum)
+print("Anzahl der Schwarzfahrer:", anzahl)
