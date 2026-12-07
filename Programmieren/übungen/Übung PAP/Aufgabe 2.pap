@@ -1,0 +1,166 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<FRAME GUID="2FB25471-B62C-4EE6-BD43-F819C095ACF8" FORMAT="0000" APP_VERSION="2.2.0.8" CHECKSUM="9974FE14C9B944A5">
+  <PROJECT FORMAT="1.00" NAME="Aufgabe 2" AUTHOR="jannik.kappmeier" CREATED="2025.11.28 08:46:44" MODIFIED="2025.12.03 10:14:48">
+    <DIAGRAMS>
+      <DIAGRAM FORMAT="1.00" ID="0" NAME="Hauptprogramm 1" CREATED="2025.11.28 08:46:49" MODIFIED="2025.12.03 10:14:48">
+        <LAYOUT FORMAT="1.00" COLUMNS="7" ROWS="12">
+          <ENTRIES>
+            <ENTRY COLUMN="0" ROW="0" ANCHOR="True">
+              <FIGURE SUBTYPE="PapTitle" FORMAT="1.00" ID="0">
+                <TEXT><![CDATA[Hauptprogramm 1]]></TEXT>
+              </FIGURE>
+            </ENTRY>
+            <ENTRY COLUMN="0" ROW="1">
+              <FIGURE SUBTYPE="PapStart" FORMAT="1.00" ID="1">
+                <TEXT><![CDATA[Start]]></TEXT>
+              </FIGURE>
+            </ENTRY>
+            <ENTRY COLUMN="0" ROW="2">
+              <FIGURE SUBTYPE="PapLoopStart" FORMAT="1.00" ID="10" ASSOCIATE="12">
+                <TEXT><![CDATA[Wiederholse solange weiter Antiquitäten = ja]]></TEXT>
+              </FIGURE>
+            </ENTRY>
+            <ENTRY COLUMN="0" ROW="3">
+              <FIGURE SUBTYPE="PapInput" FORMAT="1.00" ID="4">
+                <TEXT><![CDATA[Wie alt ist die Antiquität]]></TEXT>
+              </FIGURE>
+            </ENTRY>
+            <ENTRY COLUMN="0" ROW="4">
+              <FIGURE SUBTYPE="PapInput" FORMAT="1.00" ID="6">
+                <TEXT><![CDATA[Wie hoch ist der geschätzte Wert]]></TEXT>
+              </FIGURE>
+            </ENTRY>
+            <ENTRY COLUMN="0" ROW="5">
+              <FIGURE SUBTYPE="PapCondition" FORMAT="1.00" ID="16">
+                <TEXT><![CDATA[Älter als 50?]]></TEXT>
+              </FIGURE>
+            </ENTRY>
+            <ENTRY COLUMN="0" ROW="6">
+              <FIGURE SUBTYPE="PapCondition" FORMAT="1.00" ID="20">
+                <TEXT><![CDATA[Älter als 25?]]></TEXT>
+              </FIGURE>
+            </ENTRY>
+            <ENTRY COLUMN="0" ROW="7">
+              <FIGURE SUBTYPE="PapCondition" FORMAT="1.00" ID="24">
+                <TEXT><![CDATA[Bis 25 Jahre?]]></TEXT>
+              </FIGURE>
+            </ENTRY>
+            <ENTRY COLUMN="0" ROW="8">
+              <FIGURE SUBTYPE="PapConnector" FORMAT="1.00" ID="47">
+                <TEXT><![CDATA[]]></TEXT>
+              </FIGURE>
+            </ENTRY>
+            <ENTRY COLUMN="0" ROW="9">
+              <FIGURE SUBTYPE="PapLoopEnd" FORMAT="1.00" ID="12" ASSOCIATE="10">
+                <TEXT><![CDATA[]]></TEXT>
+              </FIGURE>
+            </ENTRY>
+            <ENTRY COLUMN="0" ROW="11">
+              <FIGURE SUBTYPE="PapEnd" FORMAT="1.00" ID="2">
+                <TEXT><![CDATA[Ende]]></TEXT>
+              </FIGURE>
+            </ENTRY>
+            <ENTRY COLUMN="1" ROW="5">
+              <FIGURE SUBTYPE="PapActivity" FORMAT="1.00" ID="18">
+                <TEXT><![CDATA[10 Prozent Abschlag]]></TEXT>
+              </FIGURE>
+            </ENTRY>
+            <ENTRY COLUMN="1" ROW="6">
+              <FIGURE SUBTYPE="PapActivity" FORMAT="1.00" ID="22">
+                <TEXT><![CDATA[15 Prozent Abschlag]]></TEXT>
+              </FIGURE>
+            </ENTRY>
+            <ENTRY COLUMN="1" ROW="7">
+              <FIGURE SUBTYPE="PapActivity" FORMAT="1.00" ID="26">
+                <TEXT><![CDATA[30 Prozent Abschlag]]></TEXT>
+              </FIGURE>
+            </ENTRY>
+            <ENTRY COLUMN="1" ROW="8">
+              <FIGURE SUBTYPE="PapOutput" FORMAT="1.00" ID="52">
+                <TEXT><![CDATA[Ausgabe von gesamtpreis]]></TEXT>
+              </FIGURE>
+            </ENTRY>
+            <ENTRY COLUMN="2" ROW="8">
+              <FIGURE SUBTYPE="PapActivity" FORMAT="1.00" ID="57">
+                <TEXT><![CDATA[Gesamtpreis += preis]]></TEXT>
+              </FIGURE>
+            </ENTRY>
+            <ENTRY COLUMN="3" ROW="8">
+              <FIGURE SUBTYPE="PapActivity" FORMAT="1.00" ID="41">
+                <TEXT><![CDATA[gesamtpreis = 0]]></TEXT>
+              </FIGURE>
+            </ENTRY>
+            <ENTRY COLUMN="4" ROW="8">
+              <FIGURE SUBTYPE="PapInput" FORMAT="1.00" ID="55">
+                <TEXT><![CDATA[weitere Antiquitäten]]></TEXT>
+              </FIGURE>
+            </ENTRY>
+            <ENTRY COLUMN="5" ROW="8">
+              <FIGURE SUBTYPE="PapCondition" FORMAT="1.00" ID="39">
+                <TEXT><![CDATA[Ist der Kunde einverstanden?]]></TEXT>
+              </FIGURE>
+            </ENTRY>
+            <ENTRY COLUMN="5" ROW="9">
+              <FIGURE SUBTYPE="PapInput" FORMAT="1.00" ID="43">
+                <TEXT><![CDATA[weitere Antiquitäten ja/nein]]></TEXT>
+              </FIGURE>
+            </ENTRY>
+            <ENTRY COLUMN="5" ROW="10">
+              <FIGURE SUBTYPE="PapActivity" FORMAT="1.00" ID="51">
+                <TEXT><![CDATA[Gesamtpreis += preis]]></TEXT>
+              </FIGURE>
+            </ENTRY>
+            <ENTRY COLUMN="6" ROW="5">
+              <FIGURE SUBTYPE="PapConnector" FORMAT="1.00" ID="28">
+                <TEXT><![CDATA[]]></TEXT>
+              </FIGURE>
+            </ENTRY>
+            <ENTRY COLUMN="6" ROW="6">
+              <FIGURE SUBTYPE="PapConnector" FORMAT="1.00" ID="30">
+                <TEXT><![CDATA[]]></TEXT>
+              </FIGURE>
+            </ENTRY>
+            <ENTRY COLUMN="6" ROW="7">
+              <FIGURE SUBTYPE="PapConnector" FORMAT="1.00" ID="33">
+                <TEXT><![CDATA[]]></TEXT>
+              </FIGURE>
+            </ENTRY>
+            <ENTRY COLUMN="6" ROW="8">
+              <FIGURE SUBTYPE="PapOutput" FORMAT="1.00" ID="38">
+                <TEXT><![CDATA[Ausgabe von Antiquitäten Preis]]></TEXT>
+              </FIGURE>
+            </ENTRY>
+          </ENTRIES>
+        </LAYOUT>
+        <CONNECTIONS>
+          <CONNECTION FORMAT="1.00" ID="15" FROM="4" TO="6" TEXT="" />
+          <CONNECTION FORMAT="1.00" ID="11" FROM="10" TO="4" TEXT="" />
+          <CONNECTION FORMAT="1.00" ID="14" FROM="6" TO="16" TEXT="" />
+          <CONNECTION FORMAT="1.00" ID="3" FROM="1" TO="10" TEXT="" />
+          <CONNECTION FORMAT="1.00" ID="29" FROM="18" TO="28" TEXT="" />
+          <CONNECTION FORMAT="1.00" ID="13" FROM="12" TO="2" TEXT="" />
+          <CONNECTION FORMAT="1.00" ID="17" FROM="16" TO="20" TEXT="nein" />
+          <CONNECTION FORMAT="1.00" ID="19" FROM="16" TO="18" TEXT="ja" />
+          <CONNECTION FORMAT="1.00" ID="21" FROM="20" TO="24" TEXT="nein" />
+          <CONNECTION FORMAT="1.00" ID="23" FROM="20" TO="22" TEXT="ja" />
+          <CONNECTION FORMAT="1.00" ID="40" FROM="38" TO="39" TEXT="" />
+          <CONNECTION FORMAT="1.00" ID="27" FROM="24" TO="26" TEXT="" />
+          <CONNECTION FORMAT="1.00" ID="31" FROM="28" TO="30" TEXT="" />
+          <CONNECTION FORMAT="1.00" ID="32" FROM="22" TO="30" TEXT="" />
+          <CONNECTION FORMAT="1.00" ID="34" FROM="30" TO="33" TEXT="" />
+          <CONNECTION FORMAT="1.00" ID="35" FROM="26" TO="33" TEXT="" />
+          <CONNECTION FORMAT="1.00" ID="37" FROM="33" TO="38" TEXT="" />
+          <CONNECTION FORMAT="1.00" ID="42" FROM="39" TO="55" TEXT="nein" />
+          <CONNECTION FORMAT="1.00" ID="44" FROM="39" TO="43" TEXT="ja" />
+          <CONNECTION FORMAT="1.00" ID="49" FROM="47" TO="12" TEXT="" />
+          <CONNECTION FORMAT="1.00" ID="46" FROM="41" TO="57" TEXT="" />
+          <CONNECTION FORMAT="1.00" ID="50" FROM="24" TO="47" TEXT="" />
+          <CONNECTION FORMAT="1.00" ID="53" FROM="52" TO="47" TEXT="" />
+          <CONNECTION FORMAT="1.00" ID="54" FROM="43" TO="51" TEXT="" />
+          <CONNECTION FORMAT="1.00" ID="56" FROM="55" TO="41" TEXT="" />
+          <CONNECTION FORMAT="1.00" ID="58" FROM="57" TO="52" TEXT="" />
+        </CONNECTIONS>
+      </DIAGRAM>
+    </DIAGRAMS>
+  </PROJECT>
+</FRAME>
